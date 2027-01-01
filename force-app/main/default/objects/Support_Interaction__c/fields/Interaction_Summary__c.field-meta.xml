@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    
+    <fullName>Interaction_Summary__c</fullName>
+    
+    
+    <label>Interaction Summary</label>
+    
+    
+    <description>Concise interaction summary. Avoid storing full sensitive transcripts without a justified retention policy.</description>
+    
+    
+    <length>32768</length>
+    
+    
+    <visibleLines>5</visibleLines>
+    
+    
+    <type>LongTextArea</type>
+    
+
+</CustomField>

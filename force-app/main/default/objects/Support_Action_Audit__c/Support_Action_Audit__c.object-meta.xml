@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    
+    <deploymentStatus>Deployed</deploymentStatus>
+    
+    
+    <description>Audit record for an action attempted or executed by an Agentforce agent. Treat this as an append-oriented audit object. Restrict edit and delete access to authorised administrators.</description>
+    
+    
+    <label>Support Action Audit</label>
+    
+    
+    <nameField>
+        
+        
+        <displayFormat>SA-{000000}</displayFormat>
+        
+        
+        <label>Support Action Audit Number</label>
+        
+        
+        <type>AutoNumber</type>
+        
+    
+    </nameField>
+    
+    
+    <pluralLabel>Support Action Audits</pluralLabel>
+    
+    
+    <sharingModel>Private</sharingModel>
+    
+
+</CustomObject>

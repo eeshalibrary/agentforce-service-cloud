@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    
+    <fullName>Action_Name__c</fullName>
+    
+    
+    <label>Action Name</label>
+    
+    
+    <description>Stable action identifier, such as Route_Case or Get_Case_Status.</description>
+    
+    
+    <length>100</length>
+    
+    
+    <required>true</required>
+    
+    
+    <type>Text</type>
+    
+
+</CustomField>

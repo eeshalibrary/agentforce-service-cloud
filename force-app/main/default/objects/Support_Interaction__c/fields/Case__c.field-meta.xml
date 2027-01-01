@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    
+    
+    <fullName>Case__c</fullName>
+    
+    
+    <label>Case</label>
+    
+    
+    <description>Case associated with this interaction.</description>
+    
+    
+    <deleteConstraint>Restrict</deleteConstraint>
+    <referenceTo>Case</referenceTo>
+    
+    
+    <relationshipLabel>Support Interactions</relationshipLabel>
+    
+    
+    <relationshipName>Support_Interactions</relationshipName>
+    
+    
+    <required>true</required>
+    
+    
+    <type>Lookup</type>
+    
+
+</CustomField>
